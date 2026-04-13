@@ -1,0 +1,8 @@
+1. 마이크로소프트 앱 관리자로 설치
+[PowerShell]
+winget install Anthropic.ClaudeCode
+>> 설치 후 claude --version 으로 확인
+
+2. 다시 켰는데 경로 못잡으면
+[CMD]
+where claude
